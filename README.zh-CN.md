@@ -1,12 +1,12 @@
-# Interview AiMate MCP 接入工具与 20 工具规范（`interview-aimate-agent`）
+# 面试AI搭子 MCP 接入工具与 20 工具规范（`interview-aimate-agent`）
 
 [![MCP 协议](https://img.shields.io/badge/MCP-2025--03--26_Streamable_HTTP-10B981?style=flat-square)](https://modelcontextprotocol.io)
 [![标准工具](https://img.shields.io/badge/MCP_Tools-20_个类型化工具-0EA5E9?style=flat-square)](./README.md#20-typed-mcp-tools--least-privilege-scopes)
-[![官网](https://img.shields.io/badge/官网-interviewaimate.com-6366F1?style=flat-square)](https://interviewaimate.com/zh?utm_source=github&utm_medium=mcp_repo&utm_campaign=gh_matrix)
+[![官网](https://img.shields.io/badge/面试AI搭子-interviewaimate.com-6366F1?style=flat-square)](https://interviewaimate.com/zh?utm_source=github&utm_medium=mcp_repo&utm_campaign=gh_matrix)
 
 **[English](./README.md)** | **简体中文**
 
-将 **Claude Code**、**OpenAI Codex CLI**、**Cursor** 或任意支持 **Streamable HTTP MCP** 的 AI 智能体，直连到你的 **[Interview AiMate](https://interviewaimate.com/zh?utm_source=github&utm_medium=mcp_repo&utm_campaign=gh_matrix)** 求职工作区——直接在编辑器中检索你的结构化简历、目标岗位 JD、云端混合检索知识库、面试排期计划与面后评分复盘记录。
+将 **Claude Code**、**OpenAI Codex CLI**、**Cursor** 或任意支持 **Streamable HTTP MCP** 的 AI 智能体，直连到你的 **[面试AI搭子（Interview AiMate）](https://interviewaimate.com/zh?utm_source=github&utm_medium=mcp_repo&utm_campaign=gh_matrix)** 求职工作区——直接在编辑器中检索你的结构化简历、目标岗位 JD、云端混合检索知识库、面试排期计划与面后评分复盘记录。
 
 - **服务端点**：`https://api.interviewaimate.com/api/agent/mcp`（JSON-RPC `2.0` Streamable HTTP）
 - **本地零明文密钥落盘**：初始化脚本仅在配置文件中登记环境变量名 `INTERVIEW_AIMATE_AGENT_API_KEY`，不将密钥写入磁盘。
