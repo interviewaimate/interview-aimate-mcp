@@ -1,0 +1,37 @@
+{
+  "name": "@interviewaimate/mcp",
+  "version": "1.0.0",
+  "description": "Official Model Context Protocol (MCP) setup CLI and 20-tool configuration reference for Interview AiMate.",
+  "type": "module",
+  "bin": {
+    "interview-aimate-mcp": "./bin/setup-agent-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "examples/",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "interview-aimate",
+    "interview-copilot",
+    "claude-code",
+    "cursor",
+    "codex",
+    "career",
+    "leetcode"
+  ],
+  "homepage": "https://interviewaimate.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/interviewaimate/interview-aimate-mcp.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "Interview AiMate Team <contact@interviewaimate.com>",
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "interview-aimate-agent": {
+      "url": "https://api.interviewaimate.com/api/agent/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:INTERVIEW_AIMATE_AGENT_API_KEY}"
+      }
+    }
+  }
+}
