@@ -5,7 +5,7 @@
 [![Website](https://img.shields.io/badge/Website-interviewaimate.com-6366F1?style=flat-square)](https://interviewaimate.com/en?utm_source=github&utm_medium=mcp_repo&utm_campaign=gh_matrix)
 [![License: MIT](https://img.shields.io/badge/License-MIT-slate?style=flat-square)](./LICENSE)
 
-**English** | **[简体中文](./README.zh-CN.md)**
+**English** | **[简体中文](./README.zh-CN.md)** | **[日本語](./README.ja.md)** | **[한국어](./README.ko.md)**
 
 Connect **Claude Code**, **OpenAI Codex CLI**, **Cursor**, or any **Streamable HTTP Model Context Protocol (MCP)** client directly to your **[Interview AiMate](https://interviewaimate.com/en?utm_source=github&utm_medium=mcp_repo&utm_campaign=gh_matrix)** workspace—including your verified Resumes, target Job Descriptions, Hybrid RAG Knowledge Collections, Interview Plans, and Post-Interview Scorecards.
 
@@ -74,5 +74,5 @@ See [`examples/cursor-mcp.json`](./examples/cursor-mcp.json).
 ## 🔗 Related Resources
 
 - 🌐 **Official Website & Desktop Client (macOS / Windows)**: [interviewaimate.com](https://interviewaimate.com/en/download?utm_source=github&utm_medium=mcp_repo&utm_campaign=gh_matrix)
-- 📖 **542 Bilingual Tech Interview Cheat Sheets**: [`interviewaimate/tech-interview-handbook`](https://github.com/interviewaimate/tech-interview-handbook)
+- 📖 **552 Quad-Lingual Tech Interview Cheat Sheets**: [`interviewaimate/tech-interview-handbook`](https://github.com/interviewaimate/tech-interview-handbook)
 - 🧩 **2,808 Free LeetCode Solving Patterns**: [interviewaimate.com/en/leetcode/patterns](https://interviewaimate.com/en/leetcode/patterns?utm_source=github&utm_medium=mcp_repo&utm_campaign=gh_matrix)

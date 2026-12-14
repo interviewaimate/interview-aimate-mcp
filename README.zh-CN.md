@@ -4,7 +4,7 @@
 [![标准工具](https://img.shields.io/badge/MCP_Tools-20_个类型化工具-0EA5E9?style=flat-square)](./README.md#20-typed-mcp-tools--least-privilege-scopes)
 [![官网](https://img.shields.io/badge/面试AI搭子-interviewaimate.com-6366F1?style=flat-square)](https://interviewaimate.com/zh?utm_source=github&utm_medium=mcp_repo&utm_campaign=gh_matrix)
 
-**[English](./README.md)** | **简体中文**
+**[English](./README.md)** | **简体中文** | **[日本語](./README.ja.md)** | **[한국어](./README.ko.md)**
 
 将 **Claude Code**、**OpenAI Codex CLI**、**Cursor** 或任意支持 **Streamable HTTP MCP** 的 AI 智能体，直连到你的 **[面试AI搭子（Interview AiMate）](https://interviewaimate.com/zh?utm_source=github&utm_medium=mcp_repo&utm_campaign=gh_matrix)** 求职工作区——直接在编辑器中检索你的结构化简历、目标岗位 JD、云端混合检索知识库、面试排期计划与面后评分复盘记录。
 
@@ -35,5 +35,5 @@
 ## 🔗 相关求职资源
 
 - 🖥️ **下载 macOS / Windows 隐身桌面客户端**：[interviewaimate.com/zh/download](https://interviewaimate.com/zh/download?utm_source=github&utm_medium=mcp_repo&utm_campaign=gh_matrix)
-- 📚 **542 篇中英双语技术面试速查手册**：[`interviewaimate/tech-interview-handbook`](https://github.com/interviewaimate/tech-interview-handbook)
+- 📚 **552 篇四语种技术面试速查手册**：[`interviewaimate/tech-interview-handbook`](https://github.com/interviewaimate/tech-interview-handbook)
 - 🧩 **免费 2,808 道 LeetCode 解题模式库 & 530 道岗位真题**：[interviewaimate.com/zh/leetcode/patterns](https://interviewaimate.com/zh/leetcode/patterns?utm_source=github&utm_medium=mcp_repo&utm_campaign=gh_matrix) · [interviewaimate.com/questions](https://interviewaimate.com/questions?utm_source=github&utm_medium=mcp_repo&utm_campaign=gh_matrix)
